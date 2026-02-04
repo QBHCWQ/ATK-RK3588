@@ -1,0 +1,1 @@
+/usr/bin/c++  -fno-exceptions -fno-rtti -O3 -DNDEBUG -rdynamic CMakeFiles/rc_base_test.dir/rc_base_test.c.o -o rc_base_test  ../libenc_rc.a ../../../base/libmpp_base.a ../../libmpp_rc.a ../../../../osal/libosal.a -lpthread 

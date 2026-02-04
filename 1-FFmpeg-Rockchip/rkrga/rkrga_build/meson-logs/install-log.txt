@@ -1,0 +1,24 @@
+# List of files installed by Meson
+# Does not contain files installed by custom scripts.
+/usr/lib/librga.so.2.1.0
+/usr/lib/librga.so.2
+/usr/lib/librga.so
+/usr/include/rga/rga.h
+/usr/include/rga/drmrga.h
+/usr/include/rga/GrallocOps.h
+/usr/include/rga/RockchipRga.h
+/usr/include/rga/RgaMutex.h
+/usr/include/rga/RgaSingleton.h
+/usr/include/rga/RgaUtils.h
+/usr/include/rga/RgaApi.h
+/usr/include/rga/im2d.h
+/usr/include/rga/im2d.hpp
+/usr/include/rga/im2d_type.h
+/usr/include/rga/im2d_version.h
+/usr/include/rga/im2d_buffer.h
+/usr/include/rga/im2d_common.h
+/usr/include/rga/im2d_single.h
+/usr/include/rga/im2d_task.h
+/usr/include/rga/im2d_mpi.h
+/usr/include/rga/im2d_expand.h
+/usr/lib/pkgconfig/librga.pc

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libvproc_vdpp.a CMakeFiles/vproc_vdpp.dir/vdpp_api.c.o CMakeFiles/vproc_vdpp.dir/vdpp.c.o CMakeFiles/vproc_vdpp.dir/vdpp2.c.o CMakeFiles/vproc_vdpp.dir/vdpp_common.c.o
+/usr/bin/ranlib libvproc_vdpp.a

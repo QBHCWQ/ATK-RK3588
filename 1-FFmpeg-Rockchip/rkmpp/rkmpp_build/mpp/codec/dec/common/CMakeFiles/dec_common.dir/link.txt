@@ -1,0 +1,2 @@
+/usr/bin/ar qc libdec_common.a CMakeFiles/dec_common.dir/h2645d_sei.c.o
+/usr/bin/ranlib libdec_common.a

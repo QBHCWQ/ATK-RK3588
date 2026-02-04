@@ -1,0 +1,46 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../inc/mpp_log.h
+rk_type.h
+../inc/rk_type.h
+mpp_log_def.h
+../inc/mpp_log_def.h
+
+../inc/mpp_log_def.h
+
+../inc/rk_type.h
+stddef.h
+-
+
+../osal/inc/mpp_dev_defs.h
+rk_type.h
+../osal/inc/rk_type.h
+
+../osal/inc/mpp_platform.h
+rk_type.h
+../osal/inc/rk_type.h
+mpp_soc.h
+../osal/inc/mpp_soc.h
+
+../osal/inc/mpp_soc.h
+mpp_dev_defs.h
+../osal/inc/mpp_dev_defs.h
+
+../osal/inc/vcodec_service.h
+rk_type.h
+../osal/inc/rk_type.h
+
+/home/linaro/FFmpeg-Rockchip/rkmpp/osal/test/mpp_platform_test.c
+mpp_log.h
+/home/linaro/FFmpeg-Rockchip/rkmpp/osal/test/mpp_log.h
+mpp_platform.h
+/home/linaro/FFmpeg-Rockchip/rkmpp/osal/test/mpp_platform.h
+vcodec_service.h
+/home/linaro/FFmpeg-Rockchip/rkmpp/osal/test/vcodec_service.h
+

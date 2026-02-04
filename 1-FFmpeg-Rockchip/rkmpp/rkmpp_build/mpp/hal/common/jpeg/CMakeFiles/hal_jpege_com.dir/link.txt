@@ -1,0 +1,2 @@
+/usr/bin/ar qc libhal_jpege_com.a CMakeFiles/hal_jpege_com.dir/hal_jpege_hdr.c.o
+/usr/bin/ranlib libhal_jpege_com.a

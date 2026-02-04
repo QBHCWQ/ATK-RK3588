@@ -1,0 +1,17 @@
+# ninja log v5
+2	63	1766475585146143812	librga.so.2.1.0.p/core_GrallocOps.cpp.o	81c917df613927da
+1	124	1766475585202812167	librga.so.2.1.0.p/core_utils_utils.cpp.o	96bc74d8ca3d9ef3
+6	371	1766475585446152750	librga.so.2.1.0.p/core_rga_sync.cpp.o	35ba9595dcca2e16
+4	372	1766475585452819615	librga.so.2.1.0.p/core_RgaApi.cpp.o	93d050bc2cc14115
+63	412	1766475585489487374	librga.so.2.1.0.p/im2d_api_src_im2d_log.cpp.o	fb9e97dd53ecd90b
+4	423	1766475585502821105	librga.so.2.1.0.p/core_RockchipRga.cpp.o	b95a9d68f705e022
+0	471	1766475585552822594	librga.so.2.1.0.p/core_utils_android_utils_src_android_utils.cpp.o	b37c70b5187b85e4
+2	488	1766475585569489758	librga.so.2.1.0.p/core_NormalRgaApi.cpp.o	a7a687e535a2c9df
+3	492	1766475585572823190	librga.so.2.1.0.p/core_RgaUtils.cpp.o	aef7a6a10d02615f
+1	708	1766475585789496312	librga.so.2.1.0.p/core_utils_drm_utils_src_drm_utils.cpp.o	9d1f5412c7f04e68
+124	871	1766475585952834512	librga.so.2.1.0.p/im2d_api_src_im2d_debugger.cpp.o	fb8e81275c9222e1
+3	1395	1766475586479516870	librga.so.2.1.0.p/core_NormalRga.cpp.o	cb569ae8ff4636e0
+372	2547	1766475587629551133	librga.so.2.1.0.p/im2d_api_src_im2d.cpp.o	ee28038e1e08bf06
+371	2555	1766475587639551431	librga.so.2.1.0.p/im2d_api_src_im2d_impl.cpp.o	56949e89f22f448a
+2555	2751	1766475587832890524	librga.so.2.1.0	d5797f51b6e083d7
+2752	3137	0	meson-install	9bd7faa9472bf40f

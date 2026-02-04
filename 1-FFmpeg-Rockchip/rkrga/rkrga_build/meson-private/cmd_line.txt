@@ -1,0 +1,11 @@
+[options]
+cpp_args = -fpermissive
+libdrm = false
+librga_demo = false
+prefix = /usr
+libdir = lib
+buildtype = release
+default_library = shared
+
+[properties]
+

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libhal_av1d_vpu.a CMakeFiles/hal_av1d_vpu.dir/hal_av1d_vdpu.c.o
+/usr/bin/ranlib libhal_av1d_vpu.a

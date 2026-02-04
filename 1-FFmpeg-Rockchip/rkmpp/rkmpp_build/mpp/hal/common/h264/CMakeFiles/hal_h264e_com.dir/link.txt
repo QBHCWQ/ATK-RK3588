@@ -1,0 +1,2 @@
+/usr/bin/ar qc libhal_h264e_com.a CMakeFiles/hal_h264e_com.dir/hal_h264e_stream_amend.c.o
+/usr/bin/ranlib libhal_h264e_com.a

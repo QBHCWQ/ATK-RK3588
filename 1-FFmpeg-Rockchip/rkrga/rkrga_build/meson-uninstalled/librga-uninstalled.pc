@@ -1,0 +1,10 @@
+prefix=/home/linaro/FFmpeg-Rockchip/rkrga/rkrga_build
+srcdir=/home/linaro/FFmpeg-Rockchip/rkrga
+libdir=${prefix}/lib
+includedir=${prefix}/include
+
+Name: librga
+Description: Userspace interface to Rockchip RGA 2D accelerator
+Version: 2.1.0
+Libs: -L${prefix}/ -lrga
+Cflags: -I${prefix}/ -I${srcdir}/ -I${prefix}/include -I${srcdir}/include -I${prefix}/im2d_api -I${srcdir}/im2d_api -I${prefix}/core/hardware -I${srcdir}/core/hardware -I${prefix}/core/utils -I${srcdir}/core/utils -I${prefix}/core/3rdparty/libdrm/include/drm -I${srcdir}/core/3rdparty/libdrm/include/drm -I${includedir}/rga
