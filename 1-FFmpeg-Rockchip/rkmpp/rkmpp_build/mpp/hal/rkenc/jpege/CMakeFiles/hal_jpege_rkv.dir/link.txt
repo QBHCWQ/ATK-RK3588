@@ -1,2 +1,0 @@
-/usr/bin/ar qc libhal_jpege_rkv.a CMakeFiles/hal_jpege_rkv.dir/hal_jpege_vepu540c.c.o CMakeFiles/hal_jpege_rkv.dir/hal_jpege_vpu720.c.o
-/usr/bin/ranlib libhal_jpege_rkv.a

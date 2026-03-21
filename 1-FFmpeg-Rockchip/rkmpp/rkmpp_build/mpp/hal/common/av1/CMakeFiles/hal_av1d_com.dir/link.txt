@@ -1,2 +1,0 @@
-/usr/bin/ar qc libhal_av1d_com.a CMakeFiles/hal_av1d_com.dir/film_grain_noise_table.c.o
-/usr/bin/ranlib libhal_av1d_com.a

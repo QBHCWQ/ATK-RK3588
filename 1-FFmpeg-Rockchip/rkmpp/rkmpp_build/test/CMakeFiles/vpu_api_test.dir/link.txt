@@ -1,1 +1,0 @@
-/usr/bin/cc -O3 -DNDEBUG -rdynamic CMakeFiles/vpu_api_test.dir/vpu_api_test.c.o -o vpu_api_test  -ldl 

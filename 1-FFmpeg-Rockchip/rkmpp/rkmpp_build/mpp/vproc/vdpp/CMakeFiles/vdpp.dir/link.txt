@@ -1,1 +1,0 @@
-/usr/bin/c++ -fPIC  -fno-exceptions -fno-rtti -O3 -DNDEBUG -shared -Wl,-soname,libvdpp.so -o libvdpp.so CMakeFiles/vdpp.dir/hwpq_vdpp_proc.cpp.o CMakeFiles/vdpp.dir/__/__/mpp_info.cpp.o  ../../../osal/libosal.a ../../base/libmpp_base.a libvproc_vdpp.a ../../../osal/libosal.a -lpthread 

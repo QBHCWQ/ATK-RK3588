@@ -1,2 +1,0 @@
-/usr/bin/ar qc libvdpu383_com.a CMakeFiles/vdpu383_com.dir/vdpu383_com.c.o
-/usr/bin/ranlib libvdpu383_com.a
